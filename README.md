@@ -5,7 +5,7 @@ If you find any of my repositories to be helpful, please give me stars ⭐ as an
 
 <img src="https://komarev.com/ghpvc/?username=locpd2005" alt="https://github.com/locpd2005" />
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=locpd2005&show_icons=true&theme=cobalt)
+<!-- ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=locpd2005&show_icons=true&theme=cobalt) -->
 
 ## 🛠️ Technologies & Tools
 
