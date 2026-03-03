@@ -3,9 +3,9 @@
 
 If you find any of my repositories to be helpful, please give me stars ⭐ as an encouragement!
 
-<img src="https://komarev.com/ghpvc/?username=haopd12" alt="https://github.com/haopd12" />
+<img src="https://komarev.com/ghpvc/?username=locpd2005" alt="https://github.com/locpd2005" />
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=haopd12&show_icons=true&theme=cobalt)
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=locpd2005&show_icons=true&theme=cobalt)
 
 ## 🛠️ Technologies & Tools
 
@@ -31,7 +31,7 @@ I am currently studying Computer Science Major at University of Engineering and 
 </p>
 
 <!--
-**haopd12/haopd12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**locpd2005/locpd2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
